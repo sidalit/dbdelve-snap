@@ -8,6 +8,10 @@ description: |
   DBDelve is a native desktop database client built with Rust and GPUI.
   Browse schemas, run queries, edit data, and connect to PostgreSQL, MySQL,
   MariaDB, SQLite, SQL Server, MongoDB, Redis and Snowflake.
+
+  To save and reuse database passwords in your desktop keyring, connect:
+
+     sudo snap connect dbdelve:password-manager-service
 license: GPL-3.0-only
 grade: stable
 confinement: strict
