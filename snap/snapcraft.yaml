@@ -5,13 +5,25 @@ title: DBDelve
 icon: snap/gui/dbdelve.png
 summary: A fast, native, multi-engine database client
 description: |
-  DBDelve is a native desktop database client built with Rust and GPUI.
-  Browse schemas, run queries, edit data, and connect to PostgreSQL, MySQL,
-  MariaDB, SQLite, SQL Server, MongoDB, Redis and Snowflake.
+  DBDelve is a native desktop database client. Browse schemas, run queries,
+  edit data, and connect to PostgreSQL, MySQL, MariaDB, SQLite, SQL Server,
+  MongoDB, Redis and Snowflake.
 
-  To save and reuse database passwords in your desktop keyring, connect:
+  **Getting started**
+
+  Connect your desktop keyring as shown below, then open DBDelve from your
+  application menu and add a database connection.
+
+  **Access**
+
+  DBDelve can open files in your home directory. To save and reuse database
+  passwords in your desktop keyring, run:
 
      sudo snap connect dbdelve:password-manager-service
+
+  To use the SSH keys and configuration in ~/.ssh for tunnels, run:
+
+     sudo snap connect dbdelve:ssh-keys
 license: GPL-3.0-only
 grade: stable
 confinement: strict
